@@ -1,0 +1,53 @@
+# section information
+section:
+  name: About Us
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+
+# your designation
+designation: Research Group
+# your company information
+company:
+  name: GSI Helmholtz Centre for Heavy Ion Research and the University of Cologne
+  url: "https://www.gsi.de/"
+
+# a summary about you
+summary: |
+
+'The Experimental Nuclear Astrophysics Group at GSI and the University of Cologne is a research group that investigates the origins of elements through storage ring experiments.'
+  ### Our Team
+  **Group Leader**
+  * **Prof. Dr. Yury A. Litvinov** - Principal Investigator
+
+  **Researchers**
+  * **Dr. David Freire-Fernández** - Project: Schottky + Isochronous Mass Spectrometry (S+IMS)
+  * **Dr. Jan Glorius** - Project:
+  * **Dr. Dmytro Dmytriev** - Project:
+  
+  **PhD Students**
+  * **Carlo Forconi** - Project: 
+  * **Zac** - Project: 
+  
+  **Master & Bachelor Students**
+  * **[Name]** - Data analysis of 
+  
+# your social links
+# give as many as you want. use font-awesome for the icons.
+socialLinks:
+- name: Email
+  icon: "fas fa-envelope"
+  url: "D.FreireFernandez@gsi.de"
+
+- name: Github
+  icon: "fab fa-github"
+  url: "https://github.com/GSI-Nuclear-Astrophysics"
+
+- name: ORCiD
+  icon: "fab fa-orcid"
+  url: "https://orcid.org/0000-0002-5898-9291"
+
+# You can put custom buttons to link your relevant resources.
+# For example, you can put link for your resume.

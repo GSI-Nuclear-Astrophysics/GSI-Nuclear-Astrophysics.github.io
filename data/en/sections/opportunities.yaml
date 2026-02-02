@@ -1,0 +1,30 @@
+section:
+  name: Open Positions
+  id: opportunities
+  enable: true
+  weight: 4  # Put this last in the navbar
+  showOnNavbar: true
+  template: sections/projects.html
+
+projects:
+  - name: PhD Positions
+    #logo: /images/sections/opportunities/phd.png # Add a generic icon here
+    summary: "We are looking for motivated PhD candidates to work on experimental nuclear astrophysics at the GSI storage rings. Topics include reaction studies, mass and half-life spectrometry."
+    role: "Available"
+    timeline: "Contact"
+    # You can link to a PDF or a GSI job portal
+    repo: "mailto:Y.Litvinov@gsi.de?subject=PhD Inquiry"
+
+  - name: Master & Bachelor Theses
+    #logo: /images/sections/opportunities/thesis.png
+    summary: "We offer various topics for Master and Bachelor theses involving data analysis (Python/C++), detector development, and simulations."
+    role: "Available"
+    timeline: "Ongoing"
+    repo: "mailto:Y.Litvinov@gsi.de?subject=Thesis Inquiry"
+
+  - name: Internships / Summer Students
+    #logo: /images/sections/opportunities/intern.png
+    summary: "Join us for a summer internship through the GSI Summer Student Program to gain hands-on experience in experimental nuclear physics."
+    role: "Seasonal"
+    timeline: "Summer 2026"
+    repo: "mailto:Y.Litvinov@gsi.de?subject=Summer project Inquiry"

@@ -1,0 +1,30 @@
+section:
+  name: Software & Tools
+  id: projects
+  enable: true
+  weight: 2
+  showOnNavbar: true
+
+projects:
+  - name: RionID
+    logo: /images/sections/projects/python.png
+    role: Group Project
+    timeline: "Active"
+    repo: https://github.com/GSI-Nuclear-Astrophysics/rionid
+    summary: "Collection of code for the identification of ringed ions in Python."
+    tags: ["academic", "python", "data-analysis"]
+
+  - name: TDMchopS
+    logo: /images/sections/projects/python.png
+    role: Group Project
+    timeline: "Active"
+    repo: https://github.com/GSI-Nuclear-Astrophysics/tdmchops
+    summary: "Code that chops NTCAP data into time chunks for high-precision analysis of Schottky signals."
+    tags: ["academic", "python", "data-analysis"]
+
+  - name: RionMass
+    logo: /images/sections/projects/python.png
+    role: Group Project
+    repo: https://github.com/GSI-Nuclear-Astrophysics/RionMass
+    summary: "Toolkit for mass measurements of ringed ions implementing the CMM with polynomial fit and splines."
+    tags: ["academic", "python", "mass-measurement"]

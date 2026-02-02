@@ -1,0 +1,17 @@
+# some information about you
+name: "Experimental Nuclear Astrophysics Group @GSI"
+nickname: "ASTRUm"
+# greeting message before your name. it will default to "Hi! I am" if not provided
+greeting: "Welcome to"
+image: "images/author/yury.jpg"
+# give your some contact information. they will be used in the footer
+contactInfo:
+  email: "D.FreireFernandez@gsi.de"
+  github: GSI-Nuclear-Astrophysics
+
+# some summary about the team
+summary:
+  - We are an experimental research group at the University of Cologne and GSI Helmholtz Centre for Heavy Ion Research.
+  - Our research focuses on storage ring experiments with nuclear (astro)physics motivation.
+  - We perform mass spectrometry, half-life spectroscopy and nuclear reaction measurements.
+  - We develop open-source tools for nuclear physics data analysis.
