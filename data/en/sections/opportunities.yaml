@@ -14,6 +14,7 @@ projects:
     timeline: "Contact"
     # You can link to a PDF or a GSI job portal
     repo: "mailto:Y.Litvinov@gsi.de?subject=PhD Inquiry"
+    tags: ["PhD", "Research"]
 
   - name: Master & Bachelor Theses
     #logo: /images/sections/opportunities/thesis.png
@@ -21,6 +22,7 @@ projects:
     role: "Available"
     timeline: "Ongoing"
     repo: "mailto:Y.Litvinov@gsi.de?subject=Thesis Inquiry"
+    tags: ["Thesis", "Students"]
 
   - name: Internships / Summer Students
     #logo: /images/sections/opportunities/intern.png
@@ -28,3 +30,4 @@ projects:
     role: "Seasonal"
     timeline: "Summer 2026"
     repo: "mailto:Y.Litvinov@gsi.de?subject=Summer project Inquiry"
+    tags: ["Internship"]
